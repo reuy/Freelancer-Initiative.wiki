@@ -4,3 +4,6 @@ Please review our Guidelines for contribution [here](https://github.com/reuy/Fre
 
 Useful Links:
 https://github.com/NordicGamerFE/usefulmods
+
+JVM argument optimizations
+https://github.com/TheUsefulLists/UsefulMods/blob/main/JavaArgumentsOptimization.md
