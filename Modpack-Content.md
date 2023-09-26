@@ -1,1 +1,0 @@
-Here is a directory of the content the mod has to offer + design stuff
